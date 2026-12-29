@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duyng2312.github.io/dji-store-vietnam-ho-chi-minh/sitemap.xml
